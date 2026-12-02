@@ -13,9 +13,9 @@ This report documents a system performance investigation using Task Manager and 
 
 | Process Name | CPU Usage | Memory Usage |
 |---|---|---|
-| [Google Chrome] | [0.3%] | [1,790 MB] |
-| [Brave Browser] | [0.4%] | [1,800 MB] |
-| [Discord] | [0.1%] | [906 MB] |
+| Google Chrome | [0.3%] | [1,790 MB] |
+| Brave Browser | [0.4%] | [1,800 MB] |
+| Discord | [0.1%] | [906 MB] |
 
 ### Overall System Resources
 
@@ -28,9 +28,9 @@ This report documents a system performance investigation using Task Manager and 
 
 | Program | Status | Startup Impact |
 |---|---|---|
-| [Discord] | Enabled | High |
-| [SteelSeriesGGEZ] | Enabled | Medium |
-| [Lightshot] | Enabled | Low |
+| Discord | Enabled | High |
+| SteelSeriesGGEZ | Enabled | Medium |
+| Lightshot | Enabled | Low |
 
 **Recommendation**: Programs with "High" startup impact that are not essential should be disabled to improve boot time. Right-click the program and select "Disable" to prevent it from launching at startup.
 
