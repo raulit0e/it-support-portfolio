@@ -28,7 +28,7 @@ This report documents a system performance investigation using Task Manager and 
 
 | Program | Status | Startup Impact |
 |---|---|---|
-| [Discord] | Enabled | High |
+| Discord | Enabled | High |
 | [SteelSeriesGGEZ] | Enabled | Medium |
 | [Lightshot] | Enabled | Low |
 
